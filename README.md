@@ -14,3 +14,11 @@
 - 配套论文：NAACL 2021
 - 我的数据仓库：[点击访问](https://github.com/huyabei/asap)
 - 原始数据来源：https://github.com/Meituan-Dianping/asap
+  
+## 二、哔哩哔哩（Bilibili）
+### 1. B站热门视频数据集
+- 研究方向：视频传播、用户互动、创作者经济
+- 数据内容：视频标题、UP主、播放量、评论等
+- 数据格式：以仓库实际文件为准
+- 我的数据仓库：[点击访问](https://github.com/huyabei/Bilibili_Dataset)
+- 原始数据来源：https://github.com/Zixuan-Wang1215/Bilibili_Dataset
