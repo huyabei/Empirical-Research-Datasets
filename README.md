@@ -7,3 +7,10 @@
 - 数据格式：CSV
 - 我的数据仓库：[点击访问](https://github.com/huyabei/Meituan-INFORMS-TSL-Research-Challenge)
 - 原始数据来源：[美团官方GitHub](https://github.com/meituan/Meituan-INFORMS-TSL-Research-Challenge)
+### 2. 大众点评ASAP评论数据集
+- 研究方向：消费者评价、在线口碑、服务质量
+- 数据规模：46,730条评论
+- 数据格式：CSV
+- 配套论文：NAACL 2021
+- 我的数据仓库：[点击访问](https://github.com/huyabei/asap)
+- 原始数据来源：https://github.com/Meituan-Dianping/asap
