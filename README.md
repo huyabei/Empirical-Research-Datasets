@@ -22,3 +22,12 @@
 - 数据格式：以仓库实际文件为准
 - 我的数据仓库：[点击访问](https://github.com/huyabei/Bilibili_Dataset)
 - 原始数据来源：https://github.com/Zixuan-Wang1215/Bilibili_Dataset
+
+## 二、抖音（Douyin）
+### 1. 主播身体动作与直播销售绩效
+- 数据规模：9,641条主样本
+- 数据格式：Excel
+- 研究方向：主播行为、直播营销、销售绩效
+- 数据档案：[查看详细信息](03_Douyin/Livestream_Ecommerce/Anchor_Body_Movements.md)
+- 原始数据：Mendeley Data
+- 配套论文：查看论文
