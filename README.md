@@ -38,3 +38,13 @@
 - 数据档案：[查看详细信息](03_Douyin/Livestream_Ecommerce/Anchor_Body_Movements.md)
 - 原始数据：Mendeley Data
 - 配套论文：查看论文
+
+## 四、小红书（Xiaohongshu）
+### 1. 小红书笔记数据集
+- 数据规模：10,427篇笔记
+- 内容垂类：8个
+- 数据格式：CSV
+- 研究方向：内容营销、用户互动、创作者经济
+- 数据档案：[查看详细信息](04_Xiaohongshu/Rednote_Notes_Dataset.md)
+- 原始数据：[Hugging Face](https://huggingface.co/datasets/FreshCrawl/rednote-xiaohongshu-notes)
+- 数据状态：已下载
