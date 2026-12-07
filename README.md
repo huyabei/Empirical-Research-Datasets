@@ -22,6 +22,13 @@
 - 数据格式：以仓库实际文件为准
 - 我的数据仓库：[点击访问](https://github.com/huyabei/Bilibili_Dataset)
 - 原始数据来源：https://github.com/Zixuan-Wang1215/Bilibili_Dataset
+### 2. 创作者驱动的人机交互数据集
+- 研究方向：创作者经济、用户互动、平台治理
+- 数据规模：353,501条视频，25,147名创作者
+- 数据来源：Mendeley Data
+- 数据档案：[查看详细信息](02_Bilibili/Creator_Human_Computer_Interaction.md)
+- 原始数据：[点击下载](https://data.mendeley.com/datasets/4jdrsxnvb7/1)
+- DOI：10.17632/4jdrsxnvb7.1
 
 ## 三、抖音（Douyin）
 ### 1. 主播身体动作与直播销售绩效
